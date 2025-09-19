@@ -1,0 +1,21 @@
+header {
+    background-color: #954cac;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
